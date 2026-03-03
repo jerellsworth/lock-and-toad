@@ -1,0 +1,39 @@
+#ifndef SFX_H
+#define SFX_H
+
+#include "bh.h"
+
+#define SND_SAMPLE_PISTOL 64
+#define SND_SAMPLE_HIT_BLOCK 65
+#define SND_SAMPLE_SLIDE_BLOCK 66
+#define SND_SAMPLE_KICK_BLOCK 67
+#define SND_SAMPLE_CRUMBLE_BLOCK 68
+#define SND_SAMPLE_BLOCK_HIT_BLOCK 69
+#define SND_SAMPLE_PING 70
+#define SND_SAMPLE_MINIGUN 71
+#define SND_SAMPLE_HIT_PC 72
+#define SND_SAMPLE_HIT_DRONE 73
+#define SND_SAMPLE_EXPLOSION 74
+#define SND_SAMPLE_SPAWN 75
+#define SND_SAMPLE_FROG_DIE 76
+#define SND_SAMPLE_GOOD_JOB 77
+#define SND_SAMPLE_FWUMP 78
+#define SND_SAMPLE_PAUSE 79
+#define SND_SAMPLE_UNPAUSE 80
+#define SND_SAMPLE_CHAINGUN 81
+#define SND_SAMPLE_CHAINGUN_SPINUP 82
+#define SND_SAMPLE_CHAINGUN_SPINDOWN 83
+#define SND_SAMPLE_CHAINGUN_SPINNING 84
+#define SND_SAMPLE_CONFIRM 72
+
+extern SFX *SFX_GLOBAL;
+
+struct SFX_s {
+    u8 last_played;
+};
+
+void SFX_init(void);
+void SFX_cleanup(void);
+void SFX_incidental(u8 sample);
+
+#endif
